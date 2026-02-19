@@ -31,11 +31,11 @@ I have gained hands-on experience using Cisco Packet Tracer, which has been inva
 - Development of a troubleshooting guide for common IT support scenarios.
 
 ## Education
-- Bachelor’s degree in Information Technology (in progress).
+- Associates degree in Information Technology from Austin Community College.
 
 ## Certifications
-- Cisco Certified Network Associate (CCNA) - [Expected completion date: MM/YYYY]
-- CompTIA A+ Certification - [Expected completion date: MM/YYYY]
+- Networking Certificate from Austin Community College - [ completion date: 06/2020]
+- Computer Programming Certificate Austin Community College - [ completion date: 06/2020]
 
 ## Technical Skills
 - Networking: TCP/IP, subnets, and routing protocols.  
